@@ -1,0 +1,14 @@
+{
+	"name": "nurdle-video",
+	"private": true,
+	"type": "module",
+	"description": "Renders part of the scrolly to a vertical video. Kept out of the site's package.json so the Pages deploy doesn't install a browser.",
+	"scripts": {
+		"setup": "npm install && npx playwright install chromium",
+		"render": "node render.mjs",
+		"render:clean": "node render.mjs --clean"
+	},
+	"devDependencies": {
+		"playwright": "^1.62.1"
+	}
+}

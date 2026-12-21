@@ -588,7 +588,7 @@
 				title="Nurdle spills from maritime accidents between 2020 and 2026"
 				aria-label="Locator map"
 				id="datawrapper-chart-mNLvW"
-				src="https://datawrapper.dwcdn.net/mNLvW/2/"
+				src="https://datawrapper.dwcdn.net/mNLvW/2/?dark=true"
 				scrolling="no"
 				frameborder="0"
 				style="width: 0; min-width: 100% !important; border: none;"
